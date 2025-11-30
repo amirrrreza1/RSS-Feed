@@ -24,14 +24,14 @@ export function TopicFilterBar({
   onToggleTopic,
 }: Props) {
   return (
-    <div className="inline-flex flex-wrap items-center gap-1 rounded-full border border-slate-700 bg-slate-900/70 p-1 text-[0.7rem]">
+    <div className="inline-flex flex-wrap items-center gap-1 rounded-full border border-slate-700 bg-secondary-pink p-1 text-[0.7rem]">
       <button
         type="button"
         onClick={onSelectAll}
-        className={`rounded-full px-3 py-1 transition ${
+        className={`rounded-full font-bold cursor-pointer px-3 py-1 transition ${
           allSelected
             ? "bg-slate-50 text-slate-900"
-            : "text-slate-300 hover:bg-slate-800"
+            : "text-primary-black hover:bg-secondary-black/40"
         }`}
       >
         All
@@ -44,10 +44,10 @@ export function TopicFilterBar({
             key={topic}
             type="button"
             onClick={() => onToggleTopic(topic)}
-            className={`rounded-full px-3 py-1 transition ${
+            className={`rounded-full font-bold cursor-pointer px-3 py-1 transition ${
               active
                 ? "bg-slate-50 text-slate-900"
-                : "text-slate-300 hover:bg-slate-800"
+                : "text-primary-black hover:bgq-secondary-black/40"
             }`}
           >
             {LABELS[topic]}

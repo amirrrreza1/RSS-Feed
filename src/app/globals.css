@@ -1,1 +1,9 @@
 @import "tailwindcss";
+
+@theme {
+  --color-primary-black: #26292B;
+  --color-secondary-black: #2E3239;
+  --color-primary-pink: #5F7ADB;
+  --color-secondary-pink: #A2B2EE;
+}
+

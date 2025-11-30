@@ -13,7 +13,7 @@ export function FeedItemCard({ item }: Props) {
         href={item.link}
         target="_blank"
         rel="noopener noreferrer"
-        className="group relative block overflow-hidden rounded-xl border border-slate-800/80 bg-slate-900/40 px-4 py-3 transition hover:border-slate-500/70 hover:bg-slate-900/80"
+        className="group relative block overflow-hidden rounded-xl border border-primary-pink bg-secondary-black px-4 py-3"
       >
         <div className="mb-1.5 flex items-center justify-between gap-3 text-[0.7rem] text-slate-400">
           <span className="truncate">{item.source}</span>

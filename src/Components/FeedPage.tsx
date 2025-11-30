@@ -71,12 +71,12 @@ export default function FeedPage({ initialItems }: Props) {
   }
 
   return (
-    <main className="min-h-screen bg-linear-to-b from-slate-950 via-slate-950 to-slate-900 text-slate-50">
+    <main className="min-h-screen bg-primary-black text-slate-50">
       <div className="mx-auto flex max-w-4xl flex-col gap-5 px-4 py-8">
         <header className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
           <div>
             <h1 className="text-3xl font-bold tracking-tight sm:text-4xl">
-              Dev Feed
+              Our Feed
             </h1>
           </div>
 
@@ -105,12 +105,13 @@ export default function FeedPage({ initialItems }: Props) {
           <div className="mt-4 flex items-center justify-between text-xs text-slate-400">
             <span>
               Showing
-              <span className="font-semibold text-slate-200">
+              <span className="font-semibold text-slate-200 mx-1">
                 {startIndex + 1}
               </span>
-              – <span className="font-semibold text-slate-200">{endIndex}</span>
+              to
+              <span className="font-semibold text-slate-200 mx-1">{endIndex}</span>
               of
-              <span className="font-semibold text-slate-200">
+              <span className="font-semibold text-slate-200 mx-1">
                 {filteredItems.length}
               </span>
               items
@@ -121,10 +122,10 @@ export default function FeedPage({ initialItems }: Props) {
                 type="button"
                 onClick={goToPrevPage}
                 disabled={page === 1}
-                className={`rounded-full border px-3 py-1 transition ${
+                className={`rounded-full text-white border border-primary-pink px-3 py-1 transition ${
                   page === 1
-                    ? "border-slate-700 text-slate-600"
-                    : "border-slate-600 text-slate-200 hover:bg-slate-800"
+                    ? "opacity-50"
+                    : "hover:bg-secondary-pink/30 cursor-pointer"
                 }`}
               >
                 Prev
@@ -132,8 +133,9 @@ export default function FeedPage({ initialItems }: Props) {
 
               <span>
                 Page
-                <span className="font-semibold text-slate-200">{page}</span> /
-                <span className="font-semibold text-slate-200">
+                <span className="font-semibold text-slate-200 mx-1">{page}</span> 
+                of
+                <span className="font-semibold text-slate-200 mx-1">
                   {totalPages}
                 </span>
               </span>
@@ -142,10 +144,10 @@ export default function FeedPage({ initialItems }: Props) {
                 type="button"
                 onClick={goToNextPage}
                 disabled={page === totalPages}
-                className={`rounded-full border px-3 py-1 transition ${
+                className={`rounded-full text-white border border-primary-pink px-3 py-1 transition ${
                   page === totalPages
-                    ? "border-slate-700 text-slate-600"
-                    : "border-slate-600 text-slate-200 hover:bg-slate-800"
+                    ? "opacity-50"
+                    : "hover:bg-secondary-pink/30 cursor-pointer"
                 }`}
               >
                 Next
