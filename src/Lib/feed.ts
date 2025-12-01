@@ -87,8 +87,8 @@ export const FEEDS: FeedConfig[] = [
 
 export const ALL_TOPICS: Topic[] = ["frontend", "backend", "ai", "design"];
 
-const ITEMS_PER_FEED = 8;
-const FEED_TIMEOUT_MS = 8000;
+const ITEMS_PER_FEED = 10;
+const FEED_TIMEOUT_MS = 10000;
 
 const parser = new Parser({
   requestOptions: {
